@@ -2,7 +2,9 @@
 [P_BI.pdf](https://github.com/user-attachments/files/22318718/P_BI.pdf)
 
 ## Video
+
 <iframe width="560" height="315" src="https://www.youtube.com/embed/Z1OtltyP_iA?si=sKlGK5x-JQuMXeSP" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 
 ## Canvas
 https://uniandes-my.sharepoint.com/:w:/g/personal/ac_rodriguezd1_uniandes_edu_co/EZVzNWLDsT1ChPtYufAas2ABAUaWiqRMULm8aVldRnnq-g?e=d6dhYA
