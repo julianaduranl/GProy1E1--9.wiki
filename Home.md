@@ -48,6 +48,8 @@ https://uniandes-my.sharepoint.com/:w:/g/personal/ac_rodriguezd1_uniandes_edu_co
 1. Establecer un cronograma más estricto para evitar dudas sobre los conjuntos de datos.  
 2. Definir más temprano los modelos que trabajará cada integrante. 
 
+---
+
 ## Documentación del modelo
 
 | **TAREA DE APRENDIZAJE** | **DECISIONES** | **PROPUESTA DE VALOR** |
