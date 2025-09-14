@@ -3,7 +3,7 @@
 
 ## Video
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/Z1OtltyP_iA?si=sKlGK5x-JQuMXeSP" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+[![Watch the video](https://img.youtube.com/vi/Z1OtltyP_iA/0.jpg)](https://www.youtube.com/watch?v=Z1OtltyP_iA)
 
 
 ## Canvas
@@ -27,8 +27,8 @@ https://uniandes-my.sharepoint.com/:w:/g/personal/ac_rodriguezd1_uniandes_edu_co
 
 ---
 
-### Felipe (Analista)
-- **Rol**:  
+### Felipe (Líder de Datos y de Analítica)
+- **Rol**: Me encargué de coordinar qué tipos de modelos podrían ser utilizados, junto con las restricciones tecnológicas y técnicas que cada uno de estos requiere. Posteriormente analicé el método de implementación y optimización de cada modelo, asegurándome de que se llegara a una comparación final que permitiera evaluar y seleccionar el mejor modelo de los 3.
 - **Tareas realizadas**: Modelo de Transformadores de Texto (BERT).
 - **Retos enfrentados**: Encontrar e instalar versiones de librerías y dependencias compatibles con las máquinas de todos los integrantes.
 - **Solución**: Crear un nuevo ambiente virtual aislado y buscar las librerías con sus versiones correctas sobre el código completo.
