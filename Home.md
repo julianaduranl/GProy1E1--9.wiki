@@ -39,10 +39,9 @@ https://uniandes-my.sharepoint.com/:w:/g/personal/ac_rodriguezd1_uniandes_edu_co
 ---
 
 ## Distribución de puntos (100 total)  
-- **Juliana (líder de proyecto y datos): 33 puntos** – mayor carga en gestión, limpieza y modelo principal.  
-- **Ana Cristina (líder de analítica): 33 puntos** – desarrollo de modelo alternativo y análisis comparativo.  
-- **Felipe (líder de negocio): 33 puntos** – redacción, alineación de negocio y presentación.  
-
+- **Juliana (líder de proyecto y datos): 33 puntos**
+- **Ana Cristina (líder de analítica): 33 puntos** 
+- **Felipe (líder de negocio): 33 puntos** 
 ---
 
 ## Puntos a mejorar para la siguiente entrega  
