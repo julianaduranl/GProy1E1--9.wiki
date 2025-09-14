@@ -1,8 +1,8 @@
 ## Presentación:
-[P_BI.pdf](https://github.com/user-attachments/files/22316648/P_BI.pdf)
+[P_BI.pdf](https://github.com/user-attachments/files/22318718/P_BI.pdf)
 
 ## Video
-https://github.com/user-attachments/assets/787eacb8-075e-459c-ba11-200f098b03b9
+<iframe width="560" height="315" src="https://www.youtube.com/embed/Z1OtltyP_iA?si=sKlGK5x-JQuMXeSP" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 ## Canvas
 https://uniandes-my.sharepoint.com/:w:/g/personal/ac_rodriguezd1_uniandes_edu_co/EZVzNWLDsT1ChPtYufAas2ABAUaWiqRMULm8aVldRnnq-g?e=d6dhYA
@@ -17,8 +17,8 @@ https://uniandes-my.sharepoint.com/:w:/g/personal/ac_rodriguezd1_uniandes_edu_co
 
 ---
 
-### Ana Cristina (Negocios)
-- **Rol**: 
+### Ana Cristina (Líder de Negocio)
+- **Rol**: Entender y comunicar información pertiente del problema para que el resultado final se alinee con las necesidades del negocio por encima de las decisiones puramente técnicas.
 - **Tareas realizadas**: El modelo de Naive Bayes y Canvas
 - **Retos enfrentados**: Manejo del tiempo.
 - **Solución**: Enfocarse mucho al final.
@@ -27,9 +27,9 @@ https://uniandes-my.sharepoint.com/:w:/g/personal/ac_rodriguezd1_uniandes_edu_co
 
 ### Felipe (Analista)
 - **Rol**:  
-- **Tareas realizadas**: Modelo de Bert.
-- **Retos enfrentados**: Instalar las versiones correctas
-- **Solución**: Crear un nuevo ambiente y buscar las librerías con sus versiones correctas.
+- **Tareas realizadas**: Modelo de Transformadores de Texto (BERT).
+- **Retos enfrentados**: Encontrar e instalar versiones de librerías y dependencias compatibles con las máquinas de todos los integrantes.
+- **Solución**: Crear un nuevo ambiente virtual aislado y buscar las librerías con sus versiones correctas sobre el código completo.
 
 ## Uso de ChatGPT en el proyecto  
 - Apoyo en la depuración de errores técnicos (NLTK, spaCy, scikit-learn).  
