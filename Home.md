@@ -8,7 +8,7 @@
 
 ---
 
-### Ana Cristina (Líder de analítica)  
+### Ana Cristina 
 - **Rol**: 
 - **Tareas realizadas**:  
 - **Retos enfrentados**:  
@@ -16,7 +16,7 @@
 
 ---
 
-### Felipe (Líder de negocio)  
+### Felipe 
 - **Rol**:  
 - **Tareas realizadas**: 
 - **Retos enfrentados**: 
