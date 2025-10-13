@@ -26,7 +26,7 @@
 - **Rol**: 
 - **Tareas realizadas**: 
 - **Retos enfrentados**: 
-- **Solución**: 
+- **Solución**:  
 
 ## Uso de ChatGPT en el proyecto  
 
@@ -39,7 +39,6 @@
 ---
 
 ## Puntos a mejorar para la siguiente entrega  
--
 
 ---
 
