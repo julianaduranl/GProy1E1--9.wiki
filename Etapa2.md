@@ -1,6 +1,6 @@
 ## Video
 
-[![Watch the video](https://img.youtube.com/CpAYBjVej_8?si=8IGc0zYihWDpgCZN/0.jpg)](https://youtu.be/CpAYBjVej_8?si=8IGc0zYihWDpgCZN)
+[![Watch the video](https://img.youtube.com/vi/video/CpAYBjVej_8?si=8IGc0zYihWDpgCZN/0.jpg)](https://youtu.be/CpAYBjVej_8?si=8IGc0zYihWDpgCZN)
 
 (Has clic en la imagen del video para visualizarlo.)
 
