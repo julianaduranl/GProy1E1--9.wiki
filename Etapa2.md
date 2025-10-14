@@ -9,8 +9,8 @@
 |--------------------|------------------------------------------------------------------------------|----------------|
 | Líder del proyecto | Define los roles y la forma de trabajo del grupo. Coordina una lluvia de ideas sobre cómo abordar el proyecto. | Juliana Durán |
 Ingeniero de Datos |  Es responsable de velar por la calidad del proceso de automatización relacionado con la construcción del modelo analítico | Juliana Duran |
-Ingeniero de software diseño y resultados | Se encarga de liderar el diseño de la aplicación y de la generación del video con los resultados obtenidos.| Ana Cristina Rodriguez |
-Ingeniero de software de desarrollo aplicación final | : Se encarga de gestionar el proceso de construcción de la aplicación.| Felipe Mesa
+Ingeniero de software diseño y resultados | Se encarga de liderar el diseño de la aplicación y de la generación del video con los resultados obtenidos.| Felipe Mesa |
+Ingeniero de software de desarrollo aplicación final | Se encarga de gestionar el proceso de construcción de la aplicación.| Ana Cristina Rodriguez
 
 
 ### Juliana (Líder de proyecto y de datos)  
@@ -21,7 +21,7 @@ Ingeniero de software de desarrollo aplicación final | : Se encarga de gestiona
 
 ---
 
-### Ana Cristina (Líder de Negocio)
+### Ana Cristina (Ingeniero de software de desarrollo aplicación final)
 - **Rol**: 
 - **Tareas realizadas**: 
 - **Retos enfrentados**: 
@@ -29,7 +29,7 @@ Ingeniero de software de desarrollo aplicación final | : Se encarga de gestiona
 
 ---
 
-### Felipe (Líder de Datos y de Analítica)
+### Felipe (Ingeniero de software responsable del diseño de la aplicación y resultados)
 - **Rol**: 
 - **Tareas realizadas**: 
 - **Retos enfrentados**: 
