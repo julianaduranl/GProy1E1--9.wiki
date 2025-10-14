@@ -1,7 +1,6 @@
 ## Video
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/CpAYBjVej_8?si=DxXqo1WvMDMlXII1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
+[![Watch the video](https://youtu.be/CpAYBjVej_8?si=8IGc0zYihWDpgCZN/0.jpg)](https://youtu.be/CpAYBjVej_8?si=8IGc0zYihWDpgCZN)
 
 (Has clic en la imagen del video para visualizarlo.)
 
