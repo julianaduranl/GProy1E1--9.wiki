@@ -55,6 +55,7 @@ Ingeniero de software de desarrollo aplicación final | : Se encarga de gestiona
 ---
 
 ## Puntos a mejorar para la siguiente entrega  
+
 Uno de los principales puntos a mejorar es seguir optimizando la calidad de los datos sintéticos generados, buscando que las nuevas instancias sean más variadas y realistas sin perder coherencia con las clases originales. También sería útil probar otros modelos de clasificación o incorporar técnicas más avanzadas, como redes neuronales o modelos basados en transformadores, para comparar su desempeño con el modelo actual.
 Otro aspecto importante es fortalecer la validación del modelo después del reentrenamiento, usando métricas más detalladas o validación cruzada, de modo que los resultados reflejen mejor la capacidad de generalización. Finalmente, se podría mejorar la API agregando control de versiones para los modelos entrenados y una interfaz más amigable para interactuar con las predicciones y los procesos de actualización.
 ---
