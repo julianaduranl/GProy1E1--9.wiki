@@ -22,16 +22,25 @@ Ingeniero de software de desarrollo aplicación final | Se encarga de gestionar 
 ---
 
 ### Ana Cristina (Ingeniero de software de desarrollo aplicación final)
-- **Rol**: 
+- **Rol**: Responsable de implementar, integrar y desplegar la aplicación final web, garantizando la comunicación correcta entre el frontend, la API REST y el modelo analítico.
 - **Tareas realizadas**: 
-- **Retos enfrentados**: 
+* Implementar el frontend 
+* Conectar la interfaz con API REST.
+* Asegurar el manejo correcto de respuestas 
+* Ejecutar pruebas funcionales e integrar los componentes del sistema.
+* Documentar el código final.
+- **Retos enfrentados**: Problemas al conectar la interfaz de usuario con la API REST del modelo
 - **Solución**: 
 
 ---
 
 ### Felipe (Ingeniero de software responsable del diseño de la aplicación y resultados)
-- **Rol**: 
+- **Rol**: Encargado de diseñar la estructura, flujo de interacción y visualización de resultados de la aplicación. Define la experiencia del usuario y cómo se presentarán las salidas del modelo analítico dentro del contexto organizacional. Asimismo, verificar los resultados finales de la aplicación y su despliegue correcto. 
 - **Tareas realizadas**: 
+* Diseñar la interfaz de usuario considerando claridad, usabilidad y accesibilidad.
+* Definir la manera de visualizar los resultados (ODS, métricas, probabilidades).
+* Coordinar con el ingeniero de datos para entender la estructura del modelo y sus salidas.
+* Apoyar la creación del video de resultados y la documentación de uso.
 - **Retos enfrentados**: 
 - **Solución**:  
 
