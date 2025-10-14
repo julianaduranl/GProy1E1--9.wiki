@@ -52,8 +52,8 @@ Ingeniero de software de desarrollo aplicación final | Se encarga de gestionar 
 
 ## Distribución de puntos (100 total)  
 - **Juliana (líder de proyecto y datos): 33 puntos**
-- **Ana Cristina (líder de analítica): 33 puntos** 
-- **Felipe (líder de negocio): 33 puntos** 
+- **Ana Cristina (Ingeniero de software de desarrollo aplicación final): 33 puntos** 
+- **Felipe (Ingeniero de software responsable del diseño de la aplicación y resultados): 33 puntos** 
 ---
 
 ## Puntos a mejorar para la siguiente entrega  
