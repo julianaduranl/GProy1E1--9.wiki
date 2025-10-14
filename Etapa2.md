@@ -1,6 +1,3 @@
-## Presentación:
--
-
 ## Video
 -
 
@@ -15,10 +12,6 @@ Ingeniero de Datos |  Es responsable de velar por la calidad del proceso de auto
 Ingeniero de software diseño y resultados | Se encarga de liderar el diseño de la aplicación y de la generación del video con los resultados obtenidos.| Ana Cristina Rodriguez |
 Ingeniero de software de desarrollo aplicación final | : Se encarga de gestionar el proceso de construcción de la aplicación.| Felipe Mesa
 
-## Distribución de los 100 puntos
-
-| Cargo              | Descripción                                                                 | Responsable   |
-|--------------------|------------------------------------------------------------------------------|----------------|
 
 ### Juliana (Líder de proyecto y de datos)  
 - **Rol**: Líder del proyecto y encargada del procesamiento, modelado y automatización de datos. Se responsabilizó por coordinar la integración entre la parte analítica (modelos de texto) y la primera parte de la parte de ingeniería (automatización y despliegue del pipeline mediante API REST).
